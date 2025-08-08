@@ -1,0 +1,14 @@
+<resources>
+
+    <string name="biometrics_failed">Biometric failed</string>
+    <string name="biometrics_title">Required authentication</string>
+    <string name="biometrics_subtitle">Confirm your identity to continue</string>
+    <string name="biometrics_signature_title">Signature Required</string>
+    <string name="biometrics_signature_subtitle">Confirm your identity to sign the message</string>
+
+    <string name="accept">Accept</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="secure_prefs_name">community_mgmt_secure_prefs</string>
+
+</resources>
